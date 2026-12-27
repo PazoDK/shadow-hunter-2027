@@ -10,7 +10,7 @@ let data;try{data=JSON.parse(localStorage.getItem(KEY))||fresh()}catch{data=fres
 if(typeof data.sleepDebt!=='number')data.sleepDebt=0;
 if(typeof data.kcal!=='number')data.kcal=2400;
 let tab='home';
-function day(){let k=dateKey();if(!data.days[k])data.days[k]={training:[],tasks:[false,false,false,false,false,false],claimed:false,meals:[false,false,false,false],water:0,sleep:'',rating:0,sleepSaved:false,checkin:'',weight:'',mealBonusClaimed:false,waterBonusClaimed:false};let d=data.days[k];if(!Array.isArray(d.tasks))d.tasks=[];while(d.tasks.length<6)d.tasks.push(false);return d}
+function day(){let k=dateKey();if(!data.days[k])data.days[k]={training:[],tasks:[false,false,false,false,false,false],claimed:false,meals:[false,false,false,false],water:0,sleep:'',rating:0,sleepSaved:false,checkin:'',weight:'',mealBonusClaimed:false,waterBonusClaimed:false};let d=data.days[k];if(!Array.isArray(d.tasks))d.tasks=[];while(d.tasks.length<6)d.tasks.push(false);if(typeof awardFoodBonuses==='function')awardFoodBonuses(d);return d}
 function save(){localStorage.setItem(KEY,JSON.stringify(data));let s=document.getElementById('saved');if(s)s.textContent='Gespeichert · '+new Date().toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})}
 function rank(){return [...ranks].reverse().find(x=>data.totalXP>=x[1])||ranks[0]}
 function card(t,b){return '<section class="card"><h2>'+t+'</h2>'+b+'</section>'}
