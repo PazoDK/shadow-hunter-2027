@@ -1,30 +1,24 @@
-PROJECT: SHADOW HUNTER – iPhone-Testpaket
+PROJECT: SHADOW HUNTER – Build 0.8
 
-Dies ist eine eigenständige lokale PWA-Grundversion. Sie speichert im Browser dieses iPhones (localStorage). Sie enthält noch KEINE Cloud-Anbindung und synchronisiert NICHT automatisch mit ChatGPT.
+PWA für iPhone. Die App speichert Daten lokal im Browser (localStorage). Es gibt weiterhin KEINE Cloud-Datenbank und KEINE automatische Synchronisierung mit ChatGPT oder zwischen Geräten.
 
-Enthalten:
-- E-Rang, Level 1, Start-XP 0
-- Datumsgesteuerte Tagesdatensätze in Europe/Berlin; alte Tage bleiben erhalten
-- Sieben Trainingsdisziplinen mit XP: Krafttraining 35, Schwimmen 25, Beweglichkeit 10, Tanzen 15, Cardio 15, Kampfsport 25, Hyrox 35
-- Tageslimit 160 XP, jede Disziplin einmal pro Datum
-- Tagesquest: fünf Kriterien, +5 XP, maximal fünf beanspruchte Tagesquests pro Kalenderwoche
-- Ernährung: 2.400 kcal Standardziel, vier Mahlzeiten, Wasser
-- Schlafdauer und Bewertung
-- Gewicht, Zielgewicht, Jahresübersicht
-- JSON-Backup exportieren und importieren
+Build 0.8:
+- Training: Krafttraining 20 XP, Schwimmen 5 XP, Beweglichkeit 10 XP, Tanzen 10 XP, Cardio 20 XP, Kampfsport 10 XP, Hyrox 10 XP.
+- Jede Disziplin ist pro Kalendertag einmal erfassbar; Tagesmaximum 85 XP. Verpasste Aktivitäten kosten keine XP.
+- Tagesquest mit sechs Kriterien: Bewegung, Ernährung (2.400 kcal als editierbares Standardziel), mindestens 2 Liter Wasser, Regeneration, Tagesreflexion und keine Süßigkeiten. Alle sechs ergeben +5 XP, täglich möglich (bis zu sieben Mal pro Woche).
+- Schlafziel 7 Stunden: Unter 7 h wird die Differenz zum Schlafdefizit addiert; über 7 h wird es um den Überschuss reduziert, mindestens auf 0. Das Defizit wird über Tage fortgeführt.
+- Ränge bleiben: E 0–749, D 750–1.999, C 2.000–3.499, B 3.500–5.499, A 5.500–8.499, S ab 8.500 XP. S-Rang erfordert zusätzlich Rangprüfung und mindestens 10 Projektwochen. Level bleibt 1.
+- Jahresarchiv für 2027, Gewicht/Zielgewicht und JSON-Backup.
 
-Noch nicht enthalten:
-- Cloud-Datenbank / Echtzeit-Synchronisierung
-- ChatGPT-Schnittstelle / automatische KI-Auswertung
-- Wochenquest +15 XP und 4-Wochen-Serienbonus +30 XP
-- Rangprüfungsablauf und Levelsystem (Level bleibt 1)
-- Push-Benachrichtigungen
+Noch nicht umgesetzt:
+- Cloud-Synchronisierung und ChatGPT-Schnittstelle.
+- Wochenquest (+15 XP), 4-Wochen-Serienbonus (+30 XP), da dafür noch keine vollständigen Kriterien im App-Code hinterlegt sind.
+- Rangprüfungsablauf, Level-Fortschritt und Push-Mitteilungen.
 
-Start:
-1. ZIP entpacken.
-2. Alle Dateien auf einen statischen HTTPS-Host hochladen (z.B. GitHub Pages).
-3. HTTPS-Seite in Safari öffnen.
-4. Teilen > Zum Home-Bildschirm.
-5. Regelmäßig Backup exportieren und in der iPhone-App „Dateien“ sichern.
+Installation:
+1. GitHub Pages bereitstellen.
+2. In Safari öffnen.
+3. Teilen > Zum Home-Bildschirm.
+4. Regelmäßig JSON-Backup exportieren und sicher ablegen.
 
-Achtung: Ohne HTTPS-Hosting kann die PWA nicht als installierbare Offline-App laufen. Die lokale Browser-Speicherung ist kein Ersatz für ein externes Backup. Die kostenlose Hosting-/Cloud-Einrichtung muss noch erfolgen.
+Hinweis: Bereits vorhandene Gesamt-XP bleiben erhalten. Die neuen Trainings-XP gelten ab Build 0.8 für neu erfasste Trainingseinheiten.
