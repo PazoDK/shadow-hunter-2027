@@ -1105,3 +1105,29 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
    background-size:700% 100%!important;
  }
 }
+
+
+/* v55 — render each rank crest as a proportional standalone image, not a stretched sprite background */
+.rank-showcase-crest .rank-crest-image{
+ display:block!important;
+ width:clamp(72px,18vw,126px)!important;
+ max-width:100%!important;
+ height:auto!important;
+ aspect-ratio:219.43 / 512!important;
+ object-fit:contain!important;
+ object-position:center!important;
+ flex:0 1 auto!important;
+ margin:0 auto!important;
+ background:transparent!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important;
+ mix-blend-mode:normal!important;
+ filter:drop-shadow(0 0 7px rgba(255,132,52,.34))!important;
+}
+.rank-showcase-crest .rank-crest-art{display:none!important}
+@media(max-width:600px){
+ .rank-showcase-crest .rank-crest-image{
+  width:clamp(66px,17vw,108px)!important;
+  height:auto!important;
+  aspect-ratio:219.43 / 512!important;
+ }
+}
