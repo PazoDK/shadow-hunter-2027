@@ -1,16 +1,15 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#070711"><title>PROJECT: SHADOW HUNTER</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css?v=40"></head>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#070711"><title>PROJECT: SHADOW HUNTER</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css?v=41"></head>
 <body>
 <header><small>SYSTEM ONLINE · NIGHTMARE PROTOCOL</small><div class="titleline"><h1>PROJECT: <span>SHADOW HUNTER</span></h1><img class="shadow-emblem" src="arise.svg" alt="ARISE"></div><p id="today"></p></header>
 <main>
 <section class="panel hero-panel"><div class="hunter-visual"><video autoplay muted loop playsinline webkit-playsinline preload="auto"><source src="shadow-army-monarch-10s.mp4" type="video/mp4"></video><div class="hunter-scan"></div><div class="hud-corner tl"></div><div class="hud-corner tr"></div><div class="hud-corner bl"></div><div class="hud-corner br"></div><div class="hud-readout left"><span>SHADOW ENERGY</span><b>100%</b><span>CORE SIGNAL</span><b>STABLE</b></div><div class="hud-readout right"><span>MONARCH SYNC</span><b>ONLINE</b><span>ARMY UNITS</span><b>∞</b></div><div class="hunter-label"><span>SHADOW EXTRACTION</span><b>ARMY // ACTIVE</b></div></div>
-<div class="rankrow"><button id="rank" aria-label="Rangübersicht öffnen">E</button><div class="rank-meta"><span>JÄGERSTATUS</span><strong id="rankName">E-RANG JÄGER</strong></div><div class="rank-progress"><div class="rank-top"><span id="rankXP">0 / 1.000 XP</span><span id="nextRank">Nächster Rang: D</span></div><div class="bar"><i id="bar"></i></div></div></div>
-<div class="level-line"><span>LEVEL <b id="level">1</b></span><span>RANG-XP <b id="rankXP2">0</b></span></div>
+<section class="rank-showcase" aria-label="Dynamischer Jägerstatus"><div class="rank-showcase-crest"><button id="rank" class="rank-button rank-e" aria-label="Rangübersicht öffnen"></button></div><div class="rank-showcase-info"><div class="rank-showcase-kicker"><span></span>JÄGERSTATUS<span></span></div><strong id="rankName" class="rank-showcase-name">E-RANG ANWÄRTER</strong><p id="rankDescription">Grundrang des Jägers – Beginn deiner Entwicklung.</p><div class="rank-showcase-xp" id="rankXP">0 / 1.000 XP</div><div class="rank-showcase-bar"><i id="bar"></i></div><div class="rank-showcase-level"><span>LEVEL <b id="level">1</b></span><span>RANG-XP <b id="rankXP2">0</b></span></div><small id="nextRank">Nächster Rang: D</small></div></section>
 </section>
 <nav><button data-tab="home">Übersicht</button><button data-tab="training">Training</button><button data-tab="mental">Mental</button><button data-tab="progress">Fortschritt</button><button data-tab="system">System</button></nav>
 <div id="view" aria-live="polite"></div></main>
 <footer><button id="backup">Backup exportieren</button><label class="import-label">Backup importieren<input id="restore" type="file" accept="application/json"></label><small id="saved">Lokal gespeichert</small></footer>
-<script src="app.js?v=40"></script><script>
+<script src="app.js?v=41"></script><script>
 (()=>{function arm(){const v=document.querySelector('.hunter-visual video');if(!v)return;
 v.pause();v.removeAttribute('controls');v.controls=false;v.muted=true;v.defaultMuted=true;v.volume=0;v.autoplay=true;v.loop=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('autoplay','');v.setAttribute('loop','');v.setAttribute('playsinline','');v.setAttribute('webkit-playsinline','');v.setAttribute('disablepictureinpicture','');
 let tries=0;const start=()=>{if(document.hidden||!v.paused)return;tries++;const p=v.play();if(p&&p.catch)p.catch(()=>{if(tries<8)setTimeout(start,350)});};
