@@ -1026,3 +1026,23 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
       drop-shadow(0 0 14px rgba(172,61,255,.4))!important;
   }
 }
+
+
+/* v51 — remove the reddish glow behind the crest; retain the crest itself */
+.rank-showcase{
+  background:
+    radial-gradient(ellipse at 82% 50%,rgba(132,38,255,.16),transparent 46%),
+    linear-gradient(90deg,#09030b 0%,#080510 45%,#080411 100%)!important;
+}
+.rank-showcase-crest .rank-crest-art{
+  filter:brightness(1.12) contrast(1.12)
+    drop-shadow(0 0 8px rgba(172,61,255,.48))
+    drop-shadow(0 0 15px rgba(120,54,220,.28))!important;
+}
+@media(max-width:600px){
+  .rank-showcase-crest .rank-crest-art{
+    filter:brightness(1.12) contrast(1.12)
+      drop-shadow(0 0 7px rgba(172,61,255,.45))
+      drop-shadow(0 0 13px rgba(120,54,220,.25))!important;
+  }
+}
