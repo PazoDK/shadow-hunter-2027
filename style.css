@@ -865,3 +865,132 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
     aspect-ratio:240 / 283!important;
   }
 }
+
+
+/* v49 — reference-locked wide hunter status composition */
+.rank-showcase{
+  position:relative!important;
+  display:grid!important;
+  grid-template-columns:40% minmax(0,60%)!important;
+  gap:0!important;
+  width:100%!important;
+  aspect-ratio:2 / 1!important;
+  min-height:0!important;
+  height:auto!important;
+  margin:12px 0 4px!important;
+  padding:clamp(10px,2vw,24px)!important;
+  box-sizing:border-box!important;
+  overflow:hidden!important;
+  border:3px solid #a93dff!important;
+  border-radius:2px!important;
+  background:
+    radial-gradient(ellipse at 18% 52%,rgba(255,77,18,.24),transparent 38%),
+    radial-gradient(ellipse at 82% 50%,rgba(132,38,255,.16),transparent 46%),
+    linear-gradient(90deg,#09030b 0%,#080510 45%,#080411 100%)!important;
+  box-shadow:0 0 12px #9b35f0,0 0 26px rgba(151,44,255,.35),inset 0 0 20px rgba(145,53,255,.13)!important;
+}
+.rank-showcase:before{
+  content:""!important;position:absolute!important;inset:8px!important;
+  border:1px solid rgba(211,143,255,.8)!important;
+  border-top:2px solid #e5a84d!important;border-bottom:2px solid #e5a84d!important;
+  pointer-events:none!important;z-index:0!important;
+}
+.rank-showcase:after{
+  content:""!important;position:absolute!important;left:40%!important;top:10%!important;bottom:10%!important;
+  width:1px!important;background:linear-gradient(transparent,rgba(255,162,72,.9),rgba(189,89,255,.8),transparent)!important;
+  pointer-events:none!important;z-index:0!important;
+}
+.rank-showcase-crest{
+  position:relative!important;z-index:1!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:100%!important;height:100%!important;min-height:0!important;
+  padding:0 10px 0 0!important;margin:0!important;
+  border:0!important;overflow:hidden!important;
+}
+.rank-showcase-crest:after{
+  content:""!important;position:absolute!important;right:0!important;top:42%!important;
+  width:9px!important;height:9px!important;transform:rotate(45deg)!important;
+  border:2px solid #f3b44f!important;box-shadow:0 0 8px #f4a33a!important;
+}
+.rank-showcase-crest .rank-button{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:100%!important;height:100%!important;min-height:0!important;
+  margin:0!important;padding:0!important;transform:none!important;
+  overflow:visible!important;background:transparent!important;border:0!important;box-shadow:none!important;
+}
+.rank-showcase-crest .rank-crest-art{
+  display:block!important;position:relative!important;
+  width:min(92%,clamp(112px,25vw,220px))!important;
+  height:auto!important;aspect-ratio:240 / 283!important;
+  min-width:0!important;min-height:0!important;flex:0 1 auto!important;
+  margin:0 auto!important;
+  background-size:700% 181%!important;
+  background-position:var(--crest-position,0%) 50%!important;
+  background-repeat:no-repeat!important;background-color:transparent!important;
+  border:0!important;border-radius:0!important;
+  filter:drop-shadow(0 0 8px rgba(255,91,31,.85)) drop-shadow(0 0 17px rgba(172,61,255,.48))!important;
+  mix-blend-mode:normal!important;
+}
+.rank-showcase-info{
+  position:relative!important;z-index:1!important;
+  display:flex!important;flex-direction:column!important;justify-content:center!important;
+  align-items:stretch!important;min-width:0!important;
+  padding:0 2px 0 clamp(10px,2vw,24px)!important;
+  gap:clamp(4px,1vw,12px)!important;text-align:center!important;
+}
+.rank-showcase-kicker{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  gap:8px!important;font-size:clamp(9px,1.8vw,16px)!important;
+  letter-spacing:.28em!important;white-space:nowrap!important;
+}
+.rank-showcase-kicker span{height:2px!important;flex:1!important;background:linear-gradient(90deg,transparent,#a94cff,#f2b24e)!important}
+.rank-showcase-name{
+  display:block!important;padding:clamp(5px,1vw,10px) 4px!important;
+  font-size:clamp(14px,3vw,32px)!important;line-height:1.12!important;
+  white-space:nowrap!important;letter-spacing:.025em!important;
+  border:2px solid #b84cff!important;
+  clip-path:polygon(4% 0,96% 0,100% 50%,96% 100%,4% 100%,0 50%)!important;
+  text-shadow:0 0 10px #bd64ff!important;box-shadow:0 0 12px rgba(173,62,255,.35)!important;
+}
+.rank-showcase-info p{margin:0!important;font-size:clamp(9px,1.7vw,16px)!important;line-height:1.25!important}
+.rank-showcase-xp{
+  margin-top:2px!important;padding:5px 3px!important;
+  font-size:clamp(14px,2.7vw,28px)!important;line-height:1.15!important;
+}
+.rank-showcase-bar{height:clamp(9px,1.5vw,17px)!important}
+.rank-showcase-level{
+  display:flex!important;justify-content:center!important;gap:clamp(12px,4vw,48px)!important;
+  padding:5px 4px!important;font-size:clamp(10px,2.1vw,22px)!important;
+  letter-spacing:.12em!important;white-space:nowrap!important;
+}
+.rank-showcase-info>small{font-size:clamp(8px,1.25vw,12px)!important}
+@media(max-width:600px){
+  .rank-showcase{
+    grid-template-columns:40% minmax(0,60%)!important;
+    aspect-ratio:2 / 1!important;
+    min-height:0!important;
+    padding:10px 8px!important;
+    border-width:2px!important;
+  }
+  .rank-showcase:before{inset:5px!important}
+  .rank-showcase:after{left:40%!important}
+  .rank-showcase-crest{padding-right:7px!important}
+  .rank-showcase-crest .rank-crest-art{
+    width:94%!important;max-width:145px!important;
+    aspect-ratio:240 / 283!important;height:auto!important;
+  }
+  .rank-showcase-info{padding-left:9px!important;gap:clamp(4px,1.2vw,7px)!important}
+  .rank-showcase-kicker{font-size:9px!important;letter-spacing:.16em!important;gap:4px!important}
+  .rank-showcase-name{font-size:clamp(12px,3.8vw,16px)!important;padding:6px 2px!important}
+  .rank-showcase-info p{font-size:clamp(8px,2.5vw,11px)!important}
+  .rank-showcase-xp{font-size:clamp(13px,3.7vw,17px)!important;padding:4px 2px!important}
+  .rank-showcase-bar{height:11px!important}
+  .rank-showcase-level{font-size:clamp(9px,2.8vw,12px)!important;gap:clamp(8px,3vw,15px)!important;letter-spacing:.07em!important;padding:4px 2px!important}
+  .rank-showcase-info>small{font-size:8px!important}
+}
+@media(max-width:370px){
+  .rank-showcase{padding:8px 6px!important}
+  .rank-showcase-info{padding-left:7px!important}
+  .rank-showcase-name{font-size:11px!important}
+  .rank-showcase-level{gap:7px!important}
+}
