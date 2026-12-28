@@ -1,4 +1,4 @@
-const CACHE='shadow-hunter-2027-v35';
+const CACHE='shadow-hunter-2027-v36';
 const ASSETS=['./','./index.html','./style.css','./app.js','./manifest.json','./shadow-army-monarch-10s.mp4','./arise.svg','./assets/crests/rank-sprite.webp'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(ASSETS);await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

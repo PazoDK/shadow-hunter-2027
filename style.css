@@ -365,3 +365,16 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
 .hunter-visual video::-webkit-media-controls-overlay-play-button,
 .hunter-visual video::-webkit-media-controls-start-playback-button,
 .hunter-visual video::-webkit-media-controls-play-button{display:none!important;visibility:hidden!important;opacity:0!important;-webkit-appearance:none!important}
+
+/* v36: original vector rank insignia, individually drawn per rank; no sprite crops */
+.rank-crest-art{display:none!important}
+.rank-crest-vector{display:grid!important;place-items:center;flex:0 0 82px;width:82px;height:94px;position:relative;background:radial-gradient(ellipse at 50% 48%,color-mix(in srgb,var(--crest) 24%,transparent),transparent 68%);filter:drop-shadow(0 0 7px color-mix(in srgb,var(--crest) 70%,transparent)) drop-shadow(0 0 17px color-mix(in srgb,var(--crest) 30%,transparent))}
+.rank-crest-vector svg{display:block;width:100%;height:100%;overflow:visible}
+.rank-crest-vector .crest-halo{fill:color-mix(in srgb,var(--crest) 12%,#080714);stroke:var(--crest);stroke-width:1.5}
+.rank-crest-vector .crest-frame{fill:none;stroke:#f6eaff;stroke-opacity:.82;stroke-width:1.2}
+.rank-crest-vector .crest-motif{stroke-linecap:round}
+.rank-crest-vector .crest-motif .cut{fill:#090817;stroke:#fff;stroke-opacity:.5;stroke-width:1.2}
+.rank-crest-vector .crest-motif .gem{fill:#fff;stroke:var(--crest);stroke-width:1}
+.rank-crest-vector .crest-rune{fill:none;stroke:var(--crest);stroke-width:1;opacity:.8}
+.rank-button .rank-crest-vector{width:72px;height:82px;flex-basis:72px}
+.rank-card .rank-crest-vector{width:86px;height:98px;flex-basis:86px}
