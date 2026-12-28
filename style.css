@@ -432,3 +432,32 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
   outline:none!important;
   box-shadow:none!important;
 }
+
+
+/* v41 — illustrated neon hunter status panel, responsive and live-data driven */
+.rank-showcase{
+ position:relative;display:grid;grid-template-columns:minmax(105px,34%) minmax(0,1fr);
+ gap:clamp(12px,3vw,26px);align-items:center;overflow:hidden;
+ min-height:220px;margin:12px 0 4px;padding:20px 18px;
+ border:2px solid #a84cff;border-radius:4px;
+ background:radial-gradient(ellipse at 18% 55%,rgba(131,42,255,.20),transparent 40%),radial-gradient(ellipse at 90% 50%,rgba(255,104,30,.09),transparent 35%),linear-gradient(110deg,#090611,#080513 58%,#0b0615);
+ box-shadow:0 0 12px rgba(181,72,255,.55),inset 0 0 22px rgba(132,47,255,.15);
+}
+.rank-showcase:before,.rank-showcase:after{content:"";position:absolute;left:8px;right:8px;height:7px;pointer-events:none;border-top:2px solid #e1a34b;border-bottom:1px solid #a94cff;opacity:.9}
+.rank-showcase:before{top:8px}.rank-showcase:after{bottom:8px}
+.rank-showcase-crest{display:grid;place-items:center;min-width:0;min-height:180px;border-right:1px solid rgba(206,139,255,.34);padding-right:10px}
+.rank-showcase-crest .rank-button{width:100%;height:100%;min-height:170px!important;display:grid;place-items:center;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+.rank-showcase-crest .rank-crest-art{width:min(100%,112px)!important;height:180px!important;min-width:0!important;min-height:0!important;flex-basis:auto!important;background-size:700% 100%!important;filter:drop-shadow(0 0 9px rgba(255,101,43,.75)) drop-shadow(0 0 20px rgba(183,69,255,.45))!important}
+.rank-showcase-info{min-width:0;text-align:center;display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.rank-showcase-kicker{display:flex;align-items:center;justify-content:center;gap:10px;color:#e8e2ff;font-size:clamp(10px,2.4vw,16px);letter-spacing:.35em;font-weight:700}
+.rank-showcase-kicker span{height:2px;flex:1;background:linear-gradient(90deg,transparent,#a84cff,#f2b24e)}
+.rank-showcase-kicker span:last-child{transform:scaleX(-1)}
+.rank-showcase-name{display:block;padding:8px 5px;border:2px solid #b84cff;color:#fff;font-size:clamp(17px,4.2vw,30px);letter-spacing:.04em;text-shadow:0 0 10px #bd64ff;box-shadow:0 0 12px rgba(173,62,255,.35);clip-path:polygon(4% 0,96% 0,100% 50%,96% 100%,4% 100%,0 50%)}
+.rank-showcase-info p{margin:0;color:#d4cce1;font-size:clamp(10px,2.2vw,15px);line-height:1.35}
+.rank-showcase-xp{margin-top:4px;padding:5px;border:1px solid #a94cff;clip-path:polygon(5% 0,95% 0,100% 50%,95% 100%,5% 100%,0 50%);font-size:clamp(17px,3.8vw,27px);font-weight:800;letter-spacing:.06em;color:#fff;text-shadow:0 0 8px #a84cff}
+.rank-showcase-bar{height:15px;border:2px solid #b84cff;border-radius:20px;padding:2px;box-shadow:0 0 12px rgba(184,76,255,.55);background:#10091b;overflow:hidden}
+.rank-showcase-bar i{display:block;width:0;height:100%;border-radius:20px;background:linear-gradient(90deg,#9b32ff,#d35cff,#8af4ff);box-shadow:0 0 10px #bb58ff;transition:width .35s ease}
+.rank-showcase-level{display:flex;justify-content:center;gap:clamp(20px,7vw,60px);padding:7px 10px;border:1px solid #a94cff;clip-path:polygon(8% 0,92% 0,100% 50%,92% 100%,8% 100%,0 50%);color:#fff;font-size:clamp(13px,3vw,22px);letter-spacing:.18em}
+.rank-showcase-level b{color:#d8a1ff;font-size:1.3em}
+.rank-showcase-info>small{color:#bda4d7;font-size:10px;letter-spacing:.08em}
+@media(max-width:390px){.rank-showcase{grid-template-columns:90px minmax(0,1fr);gap:8px;padding:16px 9px;min-height:190px}.rank-showcase-crest{min-height:150px;padding-right:6px}.rank-showcase-crest .rank-button{min-height:145px!important}.rank-showcase-crest .rank-crest-art{height:145px!important;width:76px!important}.rank-showcase-info{gap:8px}.rank-showcase-kicker{letter-spacing:.22em}.rank-showcase-name{font-size:16px}.rank-showcase-xp{font-size:16px}.rank-showcase-level{gap:14px;letter-spacing:.1em}}
