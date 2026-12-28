@@ -1063,3 +1063,20 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
     filter:drop-shadow(0 0 6px rgba(255,132,52,.38))!important;
   }
 }
+
+
+/* v53 — restore the working WebP sprite rendering; screen blend suppresses its dark tile */
+.rank-showcase-crest .rank-crest-art{
+ background-image:url('assets/crests/rank-sprite.webp')!important;
+ background-size:700% 181%!important;
+ background-repeat:no-repeat!important;
+ background-color:transparent!important;
+ mix-blend-mode:screen!important;
+ filter:brightness(1.16) contrast(1.12) drop-shadow(0 0 7px rgba(255,132,52,.36))!important;
+}
+@media(max-width:600px){.rank-showcase-crest .rank-crest-art{
+ background-image:url('assets/crests/rank-sprite.webp')!important;
+ background-size:700% 181%!important;
+ mix-blend-mode:screen!important;
+ filter:brightness(1.16) contrast(1.12) drop-shadow(0 0 6px rgba(255,132,52,.32))!important;
+}}
