@@ -408,3 +408,27 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
  .rank-card .rank-crest-art{width:52px!important;height:122px!important;flex-basis:52px!important}
  .rank-card{min-height:134px!important}
 }
+
+
+/* v39 — remove the decorative box around the original rank crest */
+.rank-button{
+  min-height:0!important;
+  height:auto!important;
+  width:auto!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  outline:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+.rank-button .rank-crest-art{
+  border:0!important;
+  border-radius:0!important;
+  background-color:transparent!important;
+  box-shadow:none!important;
+}
+.rank-button:focus,.rank-button:focus-visible{
+  outline:none!important;
+  box-shadow:none!important;
+}
