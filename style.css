@@ -1197,3 +1197,45 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
  .rank-showcase-xp{font-size:clamp(16px,4.2vw,21px)!important}
  .rank-showcase-level{gap:22px!important;font-size:12px!important}
 }
+
+
+/* v57 — centered status and rank-specific panel color */
+.rank-showcase{
+ text-align:center!important;
+ --rank-accent:#d99a69;
+ --rank-glow:rgba(217,154,105,.18);
+ --rank-border:rgba(217,154,105,.78);
+ background:
+  radial-gradient(ellipse at 50% 0%,var(--rank-glow),transparent 65%),
+  linear-gradient(145deg,#0d0918 0%,#080611 55%,#10091c 100%)!important;
+ border-color:var(--rank-accent)!important;
+ box-shadow:0 0 12px var(--rank-glow),inset 0 0 22px var(--rank-glow)!important;
+}
+.rank-showcase:before{
+ border-color:var(--rank-border)!important;
+ border-top-color:var(--rank-accent)!important;
+ border-bottom-color:var(--rank-accent)!important;
+}
+.rank-showcase-info,
+.rank-showcase-kicker,
+.rank-showcase-name,
+.rank-showcase-info p,
+.rank-showcase-xp,
+.rank-showcase-level,
+.rank-showcase-info>small{
+ text-align:center!important;
+ align-items:center!important;
+ justify-content:center!important;
+}
+.rank-showcase-info{margin-left:auto!important;margin-right:auto!important}
+.rank-showcase-kicker{width:100%!important}
+.rank-showcase-name{width:100%!important}
+.rank-showcase-bar{width:100%!important}
+.rank-showcase-level{width:100%!important}
+.rank-theme-e{--rank-accent:#d99a69;--rank-glow:rgba(217,154,105,.22);--rank-border:rgba(217,154,105,.82)}
+.rank-theme-d{--rank-accent:#dbe5f5;--rank-glow:rgba(190,210,240,.2);--rank-border:rgba(219,229,245,.82)}
+.rank-theme-c{--rank-accent:#36aaff;--rank-glow:rgba(54,170,255,.2);--rank-border:rgba(54,170,255,.82)}
+.rank-theme-b{--rank-accent:#55d99a;--rank-glow:rgba(85,217,154,.2);--rank-border:rgba(85,217,154,.82)}
+.rank-theme-a{--rank-accent:#ff536e;--rank-glow:rgba(255,83,110,.2);--rank-border:rgba(255,83,110,.82)}
+.rank-theme-s{--rank-accent:#c16aff;--rank-glow:rgba(193,106,255,.23);--rank-border:rgba(193,106,255,.86)}
+.rank-theme-top{--rank-accent:#ffc84a;--rank-glow:rgba(255,200,74,.23);--rank-border:rgba(255,200,74,.88)}
