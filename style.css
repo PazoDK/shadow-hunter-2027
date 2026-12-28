@@ -123,3 +123,9 @@ footer input{display:none}
 .stats strong{background:linear-gradient(90deg,#e1faff,#75dfff,#b89aff);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .big{background:linear-gradient(90deg,#9af3ff,#75baff,#c69aff);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 @media(max-width:390px){.titleline{gap:7px}.shadow-emblem{width:68px;height:82px}.titleline h1{font-size:18px}}
+
+/* Larger original Shadow Monarch crest */
+.shadow-emblem{width:clamp(100px,28vw,150px);height:124px;object-fit:contain;object-position:center;filter:drop-shadow(0 0 8px rgba(157,65,255,.9)) drop-shadow(0 0 20px rgba(80,205,255,.42));margin-right:-4px}
+.titleline{min-height:132px;gap:8px}
+.titleline h1{font-size:clamp(18px,4.4vw,27px);max-width:70%}
+@media(max-width:390px){.shadow-emblem{width:108px;height:128px}.titleline{min-height:138px}.titleline h1{font-size:17px}}
