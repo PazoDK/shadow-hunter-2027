@@ -236,3 +236,30 @@ footer button,footer label{font-size:11px!important;padding:10px 12px!important;
 footer input[type=file]{position:absolute!important;width:1px!important;height:1px!important;opacity:0!important;overflow:hidden!important}
 footer small{width:100%!important;text-align:center!important}
 @media(min-width:600px){body{max-width:760px!important;padding-left:20px!important;padding-right:20px!important}.hunter-visual{height:190px!important;max-height:190px!important}.attribute-card{min-height:72px!important}}
+
+/* v20 — mental iconography, reliable input visibility and rank XP meter */
+.rank-progress{display:block!important;width:100%!important;min-width:0!important;margin-top:3px!important}
+.rank-top{display:flex!important;justify-content:space-between!important;gap:8px!important;margin:5px 0 7px!important;font-size:11px!important;color:#d9c5f3!important}
+.rank-progress .bar,.bar{display:block!important;width:100%!important;height:11px!important;min-height:11px!important;overflow:hidden!important;border-radius:20px!important;background:#20142f!important;border:1px solid rgba(198,145,255,.55)!important;box-shadow:inset 0 1px 4px #05030a,0 0 8px rgba(149,76,255,.14)!important}
+.rank-progress .bar i,.bar i{display:block!important;height:100%!important;min-height:9px!important;border-radius:20px!important;background:linear-gradient(90deg,#8535ed 0%,#c05bff 52%,#82eaff 100%)!important;box-shadow:0 0 9px #a84bff,0 0 16px rgba(128,223,255,.45)!important;transition:width .25s ease!important}
+.mental-title{display:flex!important;align-items:center!important;gap:11px!important;min-width:0!important}
+.mental-icon{display:grid!important;place-items:center!important;flex:0 0 42px!important;width:42px!important;height:42px!important;border-radius:12px!important;font-size:23px!important;background:rgba(156,91,255,.14)!important;border:1px solid rgba(185,126,255,.38)!important;box-shadow:inset 0 0 14px rgba(161,80,255,.1),0 0 10px rgba(154,75,255,.1)!important}
+.mental-icon.sleep{color:#d6a5ff!important;background:linear-gradient(145deg,rgba(115,63,183,.28),rgba(22,17,45,.95))!important}
+.mental-icon.focus{background:linear-gradient(145deg,rgba(69,91,189,.25),rgba(22,17,45,.95))!important}
+.mental-icon.food{background:linear-gradient(145deg,rgba(54,151,105,.24),rgba(22,17,45,.95))!important}
+.mental-icon.water{background:linear-gradient(145deg,rgba(52,147,211,.25),rgba(22,17,45,.95))!important}
+.mental-icon.recovery{background:linear-gradient(145deg,rgba(74,166,121,.24),rgba(22,17,45,.95))!important}
+.mental-icon.journal{background:linear-gradient(145deg,rgba(197,130,255,.25),rgba(22,17,45,.95))!important}
+.mental-icon.sweets{background:linear-gradient(145deg,rgba(229,105,145,.2),rgba(22,17,45,.95))!important}
+.mental-title>span:last-child{min-width:0!important}
+.mental-title b{display:block!important;font-size:14px!important;color:#f3eaff!important}
+.mental-title small{display:block!important;font-size:10px!important;color:#b5a7c8!important;margin-top:3px!important}
+.field-label{display:block!important;margin:12px 0 6px!important;color:#d8b8ff!important;font-size:12px!important}
+input.field,textarea.field{display:block!important;width:100%!important;min-height:48px!important;padding:12px 13px!important;border:1px solid #a16de0!important;border-radius:11px!important;background:#17112a!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:16px!important;opacity:1!important;caret-color:#fff!important;box-shadow:inset 0 0 12px rgba(0,0,0,.25)!important}
+textarea.field{min-height:116px!important;line-height:1.5!important}
+input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-webkit-text-fill-color:#a99bbd!important;opacity:1!important}
+.field-feedback{display:block!important;margin:7px 0!important;color:#9be9ff!important;font-size:11px!important}
+#saveKcal,#saveReflection{display:inline-flex!important;align-items:center!important;justify-content:center!important;margin-top:9px!important;min-height:40px!important;padding:9px 14px!important;border-radius:9px!important;background:linear-gradient(100deg,#62309e,#9347d8)!important;border:1px solid #c99aff!important;color:#fff!important;font-size:12px!important;font-weight:700!important}
+.mental-row{padding:15px 0!important}
+.mental-row .progress-track{height:9px!important}
+.small-action:disabled{opacity:.8!important;color:#a8eaff!important;border-color:#5a9fb1!important}
