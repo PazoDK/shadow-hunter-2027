@@ -348,3 +348,11 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
 
 /* Fix: use the original published rank sprite asset */
 .rank-crest-art{background-image:url('assets/crests/rank-sprite.webp')!important;background-size:700% 100%!important;background-repeat:no-repeat!important;display:block!important;min-width:78px!important;min-height:94px!important;opacity:1!important;visibility:visible!important}
+
+/* v34: prevent iOS native play overlay; keep banner as an always-muted looping visual */
+.hunter-visual video{pointer-events:none!important;object-fit:cover!important;object-position:center 42%!important}
+.hunter-visual video::-webkit-media-controls,
+.hunter-visual video::-webkit-media-controls-panel,
+.hunter-visual video::-webkit-media-controls-start-playback-button,
+.hunter-visual video::-webkit-media-controls-overlay-play-button{display:none!important;-webkit-appearance:none!important;opacity:0!important}
+.hunter-visual{background:#080511!important}
