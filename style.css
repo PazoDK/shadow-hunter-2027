@@ -333,3 +333,10 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
 @keyframes crestLightning{0%,100%{opacity:.45;stroke-dashoffset:0}50%{opacity:1;stroke-dashoffset:18}}
 .rank-card{min-height:100px!important;gap:14px!important;padding:12px!important}
 .rank-card .crest-svg{flex:0 0 76px!important}
+
+/* Original illustrated rank crests — seven-panel sprite */
+.rank-crest-art{display:block;flex:0 0 66px;width:66px;height:76px;background-image:url('assets/crests/rank-sprite.webp');background-repeat:no-repeat;background-size:700% 100%;background-position:var(--crest-position,0%) center;border-radius:10px;filter:drop-shadow(0 0 7px var(--glow)) drop-shadow(0 0 15px color-mix(in srgb,var(--crest) 35%,transparent));}
+.rank-button .rank-crest-art{width:66px;height:76px;flex-basis:66px}
+.rank-card .rank-crest-art{width:76px;height:88px;flex-basis:76px}
+.rank-s .rank-crest-art{filter:drop-shadow(0 0 9px #a84bff) drop-shadow(0 0 18px rgba(181,82,255,.78)) drop-shadow(0 0 27px rgba(181,82,255,.35))}
+.rank-top .rank-crest-art{filter:drop-shadow(0 0 9px #ffc94a) drop-shadow(0 0 18px #ff9e22) drop-shadow(0 0 28px rgba(255,215,91,.62))}
