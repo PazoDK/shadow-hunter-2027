@@ -38,9 +38,10 @@ function rank(){return [...ranks].reverse().find(r=>data.totalXP>=r.min)||ranks[
 function nextRank(){const i=ranks.findIndex(r=>r.key===rank().key);return ranks[Math.min(i+1,ranks.length-1)]}
 function fmt(n){return Math.round(n).toLocaleString('de-DE')}
 function crest(r){
-const positions={e:'0%',d:'16.6667%',c:'33.3333%',b:'50%',a:'66.6667%',s:'83.3333%',top:'100%'};
-const colors={e:'#d99a69',d:'#dbe5f5',c:'#36aaff',b:'#55d99a',a:'#ff536e',s:'#c16aff',top:'#ffc84a'};
-return '<span class="rank-crest-art rank-art-'+r.color+'" role="img" aria-label="'+r.key+' Rangwappen" style="--crest-position:'+positions[r.color]+';--crest:'+colors[r.color]+'"></span>';
+const index={e:0,d:1,c:2,b:3,a:4,s:5,top:6}[r.color]??0;
+const cell=1536/7;
+const svg='<svg xmlns="http://www.w3.org/2000/svg" width="219.43" height="512" viewBox="0 0 219.43 512"><image href="https://pazodk.github.io/shadow-hunter-2027/assets/crests/rank-sprite.webp" x="'+(-index*cell)+'" y="0" width="1536" height="512" preserveAspectRatio="none"/></svg>';
+return '<img class="rank-crest-image" src="data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)+'" alt="'+r.key+' Rangwappen" loading="eager">';
 }
 function renderHeader(){const r=rank(),n=nextRank(),start=r.min,end=r.max===Infinity?30000:r.max;document.getElementById('today').textContent=new Intl.DateTimeFormat('de-DE',{dateStyle:'full',timeZone:'Europe/Berlin'}).format(new Date());const btn=document.getElementById('rank');btn.className='rank-button rank-'+r.color;btn.innerHTML=crest(r);document.getElementById('rankName').textContent=r.key==='TOP 1%'?'TOP 1% JÄGER':r.key+'-RANG '+r.name.toUpperCase();document.getElementById('rankDescription').textContent=r.key==='E'?'Grundrang des Jägers – Beginn deiner Entwicklung.':r.key==='TOP 1%'?'Der höchste Rang – du gehörst zur Spitze.':'Deine Entwicklung geht weiter. Kämpfe dich zum nächsten Rang.';document.getElementById('rankXP').textContent=fmt(data.totalXP-start)+' / '+fmt(end-start)+' XP';document.getElementById('rankXP2').textContent=fmt(data.totalXP);document.getElementById('nextRank').textContent=r.key==='TOP 1%'?'HÖCHSTER RANG':'Nächster Rang: '+n.key;document.getElementById('bar').style.width=Math.max(0,Math.min(100,(data.totalXP-start)/(end-start)*100))+'%';document.getElementById('level').textContent=Math.max(1,Math.floor(data.totalXP/250)+1);document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab))}
 function section(title,body,extra=''){return '<section class="card '+extra+'"><h2>'+title+'</h2>'+body+'</section>'}
