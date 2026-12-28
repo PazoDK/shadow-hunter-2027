@@ -1,2 +1,0 @@
-# shadow-hunter-2027
-PROJECT SHADOW HUNTER
