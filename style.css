@@ -626,3 +626,77 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
   .rank-showcase-level{font-size:clamp(11px,3vw,15px)!important;gap:12px!important;letter-spacing:.08em!important}
   .rank-showcase-info>small{font-size:9px!important}
 }
+
+
+/* v44 — match the supplied reference: broad centered crest, compact status panel */
+.rank-showcase{
+  grid-template-columns:minmax(0,40%) minmax(0,60%)!important;
+  gap:0!important;
+  min-height:0!important;
+  aspect-ratio: 2 / 1!important;
+  padding:clamp(12px,2.2vw,24px)!important;
+  border:2px solid #b64cff!important;
+  border-radius:3px!important;
+  background:
+    radial-gradient(ellipse at 22% 52%,rgba(255,87,27,.17),transparent 38%),
+    radial-gradient(ellipse at 75% 48%,rgba(141,48,255,.13),transparent 48%),
+    linear-gradient(110deg,#09030b,#070510 58%,#080410)!important;
+  box-shadow:0 0 14px rgba(175,63,255,.65),inset 0 0 20px rgba(145,53,255,.15)!important;
+}
+.rank-showcase-crest{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  height:100%!important;
+  min-height:0!important;
+  padding:0 clamp(6px,1.3vw,16px) 0 0!important;
+  border-right:1px solid rgba(255,160,79,.55)!important;
+}
+.rank-showcase-crest .rank-button{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;height:100%!important;min-height:0!important;
+  margin:0!important;padding:0!important;
+}
+.rank-showcase-crest .rank-crest-art{
+  width:min(88%,210px)!important;
+  height:84%!important;
+  min-width:0!important;min-height:0!important;
+  flex:0 1 auto!important;
+  aspect-ratio:auto!important;
+  background-size:700% 100%!important;
+  background-position:var(--crest-position,0%) center!important;
+  background-repeat:no-repeat!important;
+  filter:drop-shadow(0 0 9px rgba(255,93,35,.75)) drop-shadow(0 0 18px rgba(177,64,255,.5))!important;
+}
+.rank-showcase-info{
+  justify-content:center!important;
+  padding-left:clamp(10px,2vw,26px)!important;
+  gap:clamp(5px,1vw,12px)!important;
+}
+.rank-showcase-kicker{letter-spacing:.3em!important}
+.rank-showcase-name{font-size:clamp(14px,3vw,30px)!important}
+.rank-showcase-xp{font-size:clamp(15px,2.8vw,27px)!important}
+.rank-showcase-bar{height:clamp(10px,1.5vw,16px)!important}
+.rank-showcase-level{font-size:clamp(11px,2.4vw,22px)!important}
+.rank-showcase-info>small{font-size:clamp(8px,1.2vw,11px)!important}
+@media(max-width:600px){
+ .rank-showcase{aspect-ratio:auto!important;min-height:250px!important;grid-template-columns:39% 61%!important;padding:13px 10px!important}
+ .rank-showcase-crest{padding-right:7px!important}
+ .rank-showcase-crest .rank-crest-art{width:94%!important;height:190px!important}
+ .rank-showcase-info{padding-left:9px!important;gap:8px!important}
+ .rank-showcase-kicker{font-size:10px!important;letter-spacing:.18em!important;gap:5px!important}
+ .rank-showcase-name{font-size:clamp(14px,4vw,19px)!important;padding:7px 3px!important}
+ .rank-showcase-info p{font-size:11px!important}
+ .rank-showcase-xp{font-size:clamp(14px,3.8vw,18px)!important}
+ .rank-showcase-bar{height:13px!important}
+ .rank-showcase-level{font-size:12px!important;gap:10px!important;letter-spacing:.1em!important}
+ .rank-showcase-info>small{font-size:9px!important}
+}
+@media(max-width:370px){
+ .rank-showcase{min-height:230px!important;grid-template-columns:36% 64%!important}
+ .rank-showcase-crest .rank-crest-art{height:165px!important;width:100%!important}
+ .rank-showcase-info{gap:6px!important}
+ .rank-showcase-name{font-size:13px!important}
+}
