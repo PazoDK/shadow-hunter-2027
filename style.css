@@ -786,3 +786,34 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
     aspect-ratio:210 / 512!important;
   }
 }
+
+
+/* v47 — prevent right-edge crop, shift crest slightly left, suppress sprite backdrop */
+.rank-showcase-crest{
+  justify-content:center!important;
+  padding:0!important;
+  overflow:visible!important;
+}
+.rank-showcase-crest .rank-button{
+  justify-content:center!important;
+  overflow:visible!important;
+  transform:translateX(-6px)!important;
+}
+.rank-showcase-crest .rank-crest-art{
+  width:clamp(100px,18vw,126px)!important;
+  height:auto!important;
+  aspect-ratio:219.43 / 512!important;
+  flex:0 0 auto!important;
+  background-size:700% 100%!important;
+  background-position:var(--crest-position,0%) center!important;
+  filter:contrast(2.2) brightness(1.12) drop-shadow(0 0 7px rgba(255,105,38,.78)) drop-shadow(0 0 16px rgba(174,65,255,.4))!important;
+  mix-blend-mode:screen!important;
+}
+@media(max-width:600px){
+  .rank-showcase-crest .rank-button{transform:translateX(-6px)!important}
+  .rank-showcase-crest .rank-crest-art{
+    width:clamp(100px,18vw,126px)!important;
+    height:auto!important;
+    aspect-ratio:219.43 / 512!important;
+  }
+}
