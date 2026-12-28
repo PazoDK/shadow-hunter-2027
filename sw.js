@@ -1,4 +1,4 @@
-const C='shadow-hunter-2027-v8';
+const C='shadow-hunter-2027-v9';
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(C);await c.addAll(['./','./index.html','./style.css','./app.js','./manifest.json','./shadow-army-monarch-10s.mp4','./shadow-emblem.svg','./shadow-monarch-crest.svg']);await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;const u=new URL(e.request.url);if(u.origin!==location.origin)return;e.respondWith((async()=>{try{const res=await fetch(e.request,{cache:'no-store'});if(res.ok){const c=await caches.open(C);c.put(e.request,res.clone())}return res}catch(err){const c=await caches.open(C);return (await c.match(e.request))||c.match('./index.html')}})())});
