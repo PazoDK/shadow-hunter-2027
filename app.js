@@ -1,5 +1,7 @@
 
 const KEY='shadow-hunter-local-v1';
+const RESET_TAG='shadow-hunter-clean-start-2027-01-04';
+if(localStorage.getItem(RESET_TAG)!=='done'){localStorage.removeItem(KEY);localStorage.setItem(RESET_TAG,'done')}
 const disc=[['Krafttraining',20],['Schwimmen',5],['Beweglichkeit',10],['Tanzen',10],['Cardio',20],['Kampfsport',10],['Hyrox',10]];
 const taskNames=['Bewegung: Training oder Spaziergang am Ruhetag','Ernährung: Tagesziel von 2.400 kcal bewusst einhalten','Flüssigkeit: mindestens 2 Liter Wasser trinken','Regeneration: bewusste Ruhephase einplanen','Tagesreflexion: täglichen Check-in ausfüllen','Keine Süßigkeiten: den gesamten Tag darauf verzichten'];
 const ranks=[['E',0,749],['D',750,1999],['C',2000,3499],['B',3500,5499],['A',5500,8499],['S',8500,Infinity]];
