@@ -129,3 +129,7 @@ footer input{display:none}
 .titleline{min-height:132px;gap:8px}
 .titleline h1{font-size:clamp(18px,4.4vw,27px);max-width:70%}
 @media(max-width:390px){.shadow-emblem{width:108px;height:128px}.titleline{min-height:138px}.titleline h1{font-size:17px}}
+
+/* Remove broken temporary crest reference; original PNG will be used once hosted as a repo asset */
+.shadow-emblem{display:none!important}
+.hud-reticle b{display:none!important}
