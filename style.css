@@ -113,3 +113,67 @@ footer{background:rgba(5,5,16,.96);border-top-color:rgba(179,112,255,.25)}
 footer button,footer label{background:#17112a;border-color:rgba(179,112,255,.35);color:#e9d8ff}
 .import-label{cursor:pointer}
 @media(max-width:390px){.reward{font-size:10px}.activity-row{gap:6px}.activity-copy b{font-size:12px}.rank-top{font-size:9px}}
+
+/* v18 layout refinement: restore balanced density and stronger interaction contrast */
+html{font-size:16px}
+body{max-width:760px;margin:0 auto;padding:10px 12px 112px;line-height:1.42}
+header{padding:12px 14px;margin-bottom:12px;border-radius:18px}
+header small{font-size:9px;letter-spacing:1.5px}
+.titleline{gap:8px;align-items:center}
+.titleline h1{font-size:clamp(17px,4.7vw,23px);line-height:1.12;margin:5px 0}
+.titleline img{max-width:72px;max-height:36px}
+header p{font-size:11px;margin:4px 0 0}
+main{gap:12px}
+.hero-panel{padding:10px;margin-bottom:10px;border-radius:17px}
+.hunter-visual{height:clamp(138px,39vw,220px);min-height:0;border-radius:13px}
+.hud-readout{font-size:9px;line-height:1.5}
+.hud-readout b{font-size:12px}
+.hunter-label{font-size:10px}
+.rankrow{grid-template-columns:66px minmax(0,1fr);gap:10px;padding:8px 0 10px}
+.rank-button{min-height:70px!important}
+.rank-button .crest-svg{width:55px;height:63px}
+.rank-meta strong{font-size:15px}
+.rank-top{font-size:9px;flex-wrap:wrap}
+.level-line{font-size:9px}
+nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:7px 0 9px;margin:0 0 10px}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:0 0 auto;min-width:0;padding:10px 13px;font-size:12px;border-radius:11px;white-space:nowrap}
+#view{display:flex;flex-direction:column;gap:11px}
+.card{padding:13px 14px;margin:0;border-radius:15px}
+.card h2{font-size:15px;line-height:1.25;margin:0 0 9px}
+.card p.muted{font-size:11px;margin:4px 0 9px}
+.quest-row{display:grid;grid-template-columns:25px minmax(0,1fr) 24px;gap:9px;padding:10px 0;min-height:54px}
+.quest-icon{width:25px;font-size:19px}
+.quest-copy b{font-size:13px;line-height:1.25}
+.quest-copy small{font-size:10px;line-height:1.35}
+.quest-check,.activity-check{appearance:none;-webkit-appearance:none;width:23px;height:23px;border:2px solid #8e61d6;border-radius:6px;background:#100b22;box-shadow:inset 0 0 0 2px #090713,0 0 5px rgba(159,80,255,.25);display:grid;place-content:center}
+.quest-check:checked,.activity-check:checked{background:linear-gradient(145deg,#d45cff,#7e26ed);border-color:#f0b5ff;box-shadow:0 0 8px #b64cff,0 0 16px rgba(181,74,255,.75),inset 0 0 0 1px #fff}
+.quest-check:checked:after,.activity-check:checked:after{content:"✓";font-size:16px;font-weight:1000;color:white;line-height:1;text-shadow:0 1px 3px #4c087e}
+.primary{min-height:44px;font-size:13px;font-weight:800;border-radius:11px}
+.summary-grid,.highlight-grid{gap:8px}
+.summary-grid>div,.highlight-grid>div{padding:10px;border-radius:10px}
+.summary-grid b{font-size:15px}
+.highlight-grid span{font-size:19px}
+.highlight-grid b{font-size:12px}
+.highlight-grid small{font-size:9px}
+.activity-row{gap:8px;padding:10px 0;min-height:58px}
+.activity-icon{width:25px;font-size:18px}
+.activity-copy b{font-size:12px}
+.activity-copy small{font-size:10px}
+.reward{font-size:11px}
+.reward small{font-size:9px}
+.mental-row{padding:12px 0}
+.mental-head b{font-size:13px}
+.mental-head strong{font-size:12px}
+.step-controls{margin:9px 0 5px}
+.step-controls button{min-width:40px;min-height:37px;font-size:16px;font-weight:800;border:1px solid #bd7aff;box-shadow:0 0 8px rgba(167,82,255,.22)}
+.step-controls span{font-size:9px}
+.small-action{padding:8px 11px;border-radius:8px}
+.field{width:100%;min-height:42px;padding:10px 11px;font-size:14px}
+.radar-wrap{max-width:310px}
+.attribute-totals{gap:6px}
+.attribute-totals div{padding:8px;font-size:10px}
+footer{padding:10px 8px calc(10px + env(safe-area-inset-bottom));gap:7px}
+footer button,footer label{padding:10px 12px;font-size:11px}
+footer small{font-size:10px}
+@media(min-width:600px){body{padding-left:20px;padding-right:20px}.card{padding:17px 19px}.quest-row{padding:12px 0}.hunter-visual{height:220px}}
