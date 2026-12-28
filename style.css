@@ -56,3 +56,30 @@ footer input{display:none}
 .hunter-label span{font-size:8px;letter-spacing:2px;color:#8cecff;font-weight:800}
 .hunter-label b{font-size:11px;letter-spacing:1.5px;color:#f0eaff}
 @media(min-width:600px){.hunter-visual{aspect-ratio:16/7}}
+
+/* JARVIS / Solo Leveling system HUD */
+.hunter-visual{aspect-ratio:960/376;margin-bottom:13px;border:1px solid rgba(95,222,255,.62);border-radius:8px;box-shadow:0 0 0 1px rgba(145,104,255,.22),0 0 25px rgba(53,177,255,.19),inset 0 0 28px rgba(0,0,0,.7)}
+.hunter-visual video{object-fit:cover;filter:saturate(1.13) contrast(1.08)}
+.hunter-visual:after{background:linear-gradient(180deg,rgba(2,7,18,.28),transparent 30%,rgba(3,7,18,.18) 68%,rgba(3,7,18,.82)),linear-gradient(90deg,rgba(3,10,26,.55),transparent 35%,transparent 65%,rgba(17,8,42,.48))}
+.hunter-scan{opacity:.42;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(99,228,255,.13) 4px,transparent 5px),linear-gradient(90deg,transparent 49.8%,rgba(116,224,255,.12) 50%,transparent 50.2%);animation:hunterScan 7s linear infinite}
+@keyframes hunterScan{from{background-position:0 -120px,0 0}to{background-position:0 260px,0 0}}
+.hud-corner{position:absolute;z-index:3;width:19px;height:19px;border-color:#78eaff;border-style:solid;filter:drop-shadow(0 0 5px #43dfff);opacity:.95}
+.hud-corner.tl{top:8px;left:8px;border-width:2px 0 0 2px}.hud-corner.tr{top:8px;right:8px;border-width:2px 2px 0 0}.hud-corner.bl{bottom:8px;left:8px;border-width:0 0 2px 2px}.hud-corner.br{bottom:8px;right:8px;border-width:0 2px 2px 0}
+.hud-reticle{position:absolute;z-index:3;left:50%;top:46%;transform:translate(-50%,-50%);width:74px;height:74px;border:1px solid rgba(112,229,255,.5);border-radius:50%;display:grid;place-items:center;color:#a6f2ff;font-size:7px;letter-spacing:1px;text-shadow:0 0 8px #2dcfff;opacity:.78}
+.hud-reticle:before,.hud-reticle:after{content:"";position:absolute;background:rgba(112,229,255,.7)}
+.hud-reticle:before{width:96px;height:1px}.hud-reticle:after{height:96px;width:1px}
+.hud-reticle i{position:absolute;width:52px;height:52px;border:1px dashed rgba(160,131,255,.8);border-radius:50%;animation:hudSpin 12s linear infinite}
+@keyframes hudSpin{to{transform:rotate(360deg)}}
+.hud-reticle b{z-index:1;background:rgba(3,10,24,.75);padding:4px 3px;font-size:6px;white-space:nowrap}
+.hud-readout{position:absolute;z-index:3;top:13px;display:flex;flex-direction:column;gap:3px;font:7px/1.2 ui-monospace,monospace;letter-spacing:1px;text-shadow:0 0 7px #000}
+.hud-readout.left{left:15px}.hud-readout.right{right:15px;text-align:right}
+.hud-readout span{color:#7feaff;opacity:.85}.hud-readout b{color:#e4d7ff;font-size:10px;letter-spacing:1.2px;margin-bottom:5px}
+.hunter-label{left:15px;bottom:13px}.hunter-label span{font-size:8px;color:#7ceaff;letter-spacing:2.5px}.hunter-label b{font-size:12px;color:#e3d8ff;letter-spacing:2px}
+.rankrow{position:relative;padding:7px 5px 13px;border-bottom:1px solid rgba(105,220,255,.18)}
+.rankrow:after{content:"SYSTEM IDENTIFICATION  /  HUNTER PROFILE";position:absolute;right:4px;bottom:2px;font:6px ui-monospace,monospace;letter-spacing:1.1px;color:rgba(117,222,255,.55)}
+.rankrow>b{color:#7beaff;border-color:rgba(104,226,255,.8);background:linear-gradient(145deg,rgba(38,121,168,.22),rgba(99,64,180,.2));box-shadow:0 0 20px rgba(64,211,255,.2),inset 0 0 18px rgba(83,191,255,.1);text-shadow:0 0 14px rgba(91,226,255,.8)}
+.rankrow div{color:#8cecff;font:10px ui-monospace,monospace;letter-spacing:1.5px}.rankrow strong{color:#e3d8ff;font-size:19px;letter-spacing:1px;text-shadow:0 0 12px rgba(157,124,255,.28)}
+.stats div{color:#82dff5;border-color:rgba(93,211,255,.2);background:linear-gradient(145deg,rgba(5,16,32,.92),rgba(14,15,37,.9));font-family:ui-monospace,monospace}
+.stats strong{color:#a7efff;text-shadow:0 0 12px rgba(91,222,255,.3);font-family:ui-monospace,monospace}
+.bar{background:#121c31;border-color:rgba(104,211,255,.18)}.bar i{background:linear-gradient(90deg,#4de5ff,#6d9cff,#b18aff);box-shadow:0 0 14px rgba(91,213,255,.85)}
+@media(max-width:420px){.hud-readout{font-size:6px}.hud-readout b{font-size:8px}.hud-reticle{width:58px;height:58px}.hud-reticle i{width:42px;height:42px}.hud-reticle:before{width:76px}.hud-reticle:after{height:76px}}
