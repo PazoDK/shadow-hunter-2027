@@ -1131,3 +1131,69 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
   aspect-ratio:219.43 / 512!important;
  }
 }
+
+
+/* v56 — crest-free centered hunter status panel */
+.rank-showcase{
+ display:flex!important;
+ flex-direction:column!important;
+ align-items:center!important;
+ justify-content:center!important;
+ width:100%!important;
+ min-height:0!important;
+ aspect-ratio:auto!important;
+ box-sizing:border-box!important;
+ padding:clamp(20px,4vw,34px) clamp(14px,4vw,30px)!important;
+ gap:clamp(10px,2vw,16px)!important;
+ background:
+   radial-gradient(ellipse at 50% 0%,rgba(154,65,255,.16),transparent 58%),
+   linear-gradient(145deg,#0d0918 0%,#080611 55%,#10091c 100%)!important;
+}
+.rank-showcase:after{display:none!important}
+.rank-showcase:before{
+ inset:8px!important;
+ border:1px solid rgba(195,130,255,.72)!important;
+ border-top:2px solid #e6ad58!important;
+ border-bottom:2px solid #e6ad58!important;
+}
+.rank-showcase-info{
+ position:relative!important;z-index:1!important;
+ width:100%!important;max-width:620px!important;
+ display:flex!important;flex-direction:column!important;
+ align-items:center!important;justify-content:center!important;
+ text-align:center!important;
+ padding:0!important;margin:0 auto!important;
+ gap:clamp(9px,2vw,15px)!important;
+}
+.rank-showcase-kicker{width:100%!important;justify-content:center!important}
+.rank-showcase-name{
+ width:100%!important;box-sizing:border-box!important;
+ text-align:center!important;
+}
+.rank-showcase-info p{width:100%!important;text-align:center!important}
+.rank-showcase-xp{width:100%!important;text-align:center!important}
+.rank-showcase-bar{width:100%!important}
+.rank-showcase-level{
+ width:100%!important;justify-content:center!important;
+ text-align:center!important;
+}
+.rank-showcase-info>small{text-align:center!important}
+.rank-showcase-crest{display:none!important}
+.rank-showcase-crest,.rank-showcase-crest *{display:none!important}
+.rank-showcase-crest:after{display:none!important}
+.rank-showcase-crest .rank-crest-image,
+.rank-showcase-crest .rank-crest-art{display:none!important}
+@media(max-width:600px){
+ .rank-showcase{
+  aspect-ratio:auto!important;min-height:0!important;
+  grid-template-columns:none!important;
+  padding:22px 14px!important;
+  gap:10px!important;
+ }
+ .rank-showcase-info{padding:0!important;gap:9px!important}
+ .rank-showcase-kicker{font-size:10px!important;letter-spacing:.22em!important}
+ .rank-showcase-name{font-size:clamp(15px,4.2vw,21px)!important;white-space:normal!important}
+ .rank-showcase-info p{font-size:12px!important}
+ .rank-showcase-xp{font-size:clamp(16px,4.2vw,21px)!important}
+ .rank-showcase-level{gap:22px!important;font-size:12px!important}
+}
