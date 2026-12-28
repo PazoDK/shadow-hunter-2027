@@ -1046,3 +1046,20 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
       drop-shadow(0 0 13px rgba(120,54,220,.25))!important;
   }
 }
+
+
+/* v52 — use the transparent PNG rank sprite instead of the tinted WebP tile */
+.rank-showcase-crest .rank-crest-art{
+  background-image:url('assets/crests/rank-sprite.png')!important;
+  background-repeat:no-repeat!important;
+  background-color:transparent!important;
+  mix-blend-mode:normal!important;
+  filter:drop-shadow(0 0 7px rgba(255,132,52,.42))!important;
+}
+@media(max-width:600px){
+  .rank-showcase-crest .rank-crest-art{
+    background-image:url('assets/crests/rank-sprite.png')!important;
+    mix-blend-mode:normal!important;
+    filter:drop-shadow(0 0 6px rgba(255,132,52,.38))!important;
+  }
+}
