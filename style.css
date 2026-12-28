@@ -994,3 +994,35 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
   .rank-showcase-name{font-size:11px!important}
   .rank-showcase-level{gap:7px!important}
 }
+
+
+/* v50 — remove the dark sprite tile visually and move the crest left */
+.rank-showcase-crest{
+  background:transparent!important;
+  overflow:visible!important;
+  justify-content:flex-start!important;
+  padding-left:0!important;
+}
+.rank-showcase-crest .rank-button{
+  justify-content:flex-start!important;
+  transform:translateX(-16px)!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+.rank-showcase-crest .rank-crest-art{
+  background-color:transparent!important;
+  mix-blend-mode:screen!important;
+  filter:brightness(1.22) contrast(1.18)
+    drop-shadow(0 0 8px rgba(255,91,31,.82))
+    drop-shadow(0 0 17px rgba(172,61,255,.42))!important;
+}
+@media(max-width:600px){
+  .rank-showcase-crest .rank-button{transform:translateX(-13px)!important}
+  .rank-showcase-crest .rank-crest-art{
+    mix-blend-mode:screen!important;
+    filter:brightness(1.22) contrast(1.18)
+      drop-shadow(0 0 7px rgba(255,91,31,.8))
+      drop-shadow(0 0 14px rgba(172,61,255,.4))!important;
+  }
+}
