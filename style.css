@@ -391,7 +391,7 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
  min-height:0!important;
  aspect-ratio:210 / 512!important;
  border-radius:0!important;
- background-image:url('./assets/crests/rank-sprite.webp')!important;
+ background-image:url('./assets/crests/rank-sprite.png')!important;
  background-repeat:no-repeat!important;
  background-size:700% 100%!important;
  background-position:var(--crest-position,0%) center!important;
