@@ -1,5 +1,7 @@
 const KEY='shadow-hunter-local-v1';
 const RESET_TAG='shadow-hunter-clean-start-2027-01-04';
+const MANUAL_RESET_TAG='shadow-hunter-manual-clean-reset-2026-12-28-v1';
+if(localStorage.getItem(MANUAL_RESET_TAG)!=='done'){localStorage.removeItem(KEY);localStorage.setItem(MANUAL_RESET_TAG,'done')}
 const berlinToday=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 if(berlinToday>='2027-01-04'&&localStorage.getItem(RESET_TAG)!=='done'){localStorage.removeItem(KEY);localStorage.setItem(RESET_TAG,'done')}
 const activities=[
