@@ -310,3 +310,26 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
 #view .attribute-card .attribute-value{display:flex!important;flex-direction:column!important;align-items:flex-end!important;gap:0!important;color:var(--attr-color)!important;font-size:21px!important;font-weight:900!important;line-height:1!important;white-space:nowrap!important;text-shadow:0 0 12px var(--attr-glow)!important}
 #view .attribute-card .attribute-value small{font-size:9px!important;letter-spacing:1px!important;color:#d7cce5!important;margin-top:4px!important}
 @media(max-width:390px){#view .attribute-list>.attribute-card{grid-template-columns:48px minmax(0,1fr) 46px!important;gap:10px!important;padding:12px!important;min-height:80px!important}#view .attribute-card .attribute-symbol{width:46px!important;height:46px!important;font-size:25px!important}#view .attribute-card .attribute-info b{font-size:14px!important}#view .attribute-card .attribute-value{font-size:18px!important}}
+
+/* FINAL CREST FORGE — seven distinct hunter ranks */
+.crest-svg{width:76px!important;height:86px!important;overflow:visible!important;filter:drop-shadow(0 0 7px var(--glow)) drop-shadow(0 0 15px color-mix(in srgb,var(--crest) 38%,transparent))!important;transition:transform .25s ease,filter .25s ease!important}
+.rank-card:active .crest-svg,.rank-button:active .crest-svg{transform:scale(1.06)!important}
+.crest-aura{fill:none!important;stroke:var(--crest)!important;stroke-width:1.1!important;stroke-opacity:.55!important;stroke-dasharray:2 3!important}
+.crest-frame{fill:rgba(9,7,24,.94)!important;stroke:var(--crest)!important;stroke-width:3!important;stroke-linejoin:round!important}
+.crest-inner{fill:color-mix(in srgb,var(--crest) 19%,#090817)!important;stroke:color-mix(in srgb,var(--crest) 75%,white)!important;stroke-width:1.25!important}
+.crest-mark{fill:var(--crest)!important;fill-opacity:.86!important;stroke:#fff!important;stroke-opacity:.7!important;stroke-width:1.1!important;stroke-linejoin:round!important}
+.crest-detail{fill:none!important;stroke:#fff!important;stroke-width:2!important;stroke-linecap:round!important;stroke-linejoin:round!important;filter:drop-shadow(0 0 2px var(--crest))!important}
+.crest-star{fill:#fff!important;stroke:var(--crest)!important;stroke-width:2!important;filter:drop-shadow(0 0 5px var(--crest))!important}
+.crest-rune{fill:none!important;stroke:var(--crest)!important;stroke-width:2!important;stroke-linecap:round!important;opacity:.85!important}
+.crest-letter{fill:#fff!important;font-size:12px!important;font-weight:1000!important;paint-order:stroke!important;stroke:#10091d!important;stroke-width:2.5px!important;letter-spacing:.3px!important}
+.rank-e .crest-mark{fill:#b87943!important}.rank-d .crest-mark{fill:#d6e0ed!important}.rank-c .crest-mark{fill:#39aaff!important}.rank-b .crest-mark{fill:#43d17d!important}.rank-a .crest-mark{fill:#ff4d55!important}.rank-s .crest-mark{fill:#b45cff!important}.rank-top .crest-mark{fill:#ffd45e!important}
+.rank-e .crest-frame{stroke:#d69a60!important}.rank-d .crest-frame{stroke:#edf4ff!important}.rank-c .crest-frame{stroke:#66c5ff!important}.rank-b .crest-frame{stroke:#70f0a0!important}.rank-a .crest-frame{stroke:#ff7580!important}.rank-s .crest-frame{stroke:#d69aff!important;stroke-width:3.5!important}.rank-top .crest-frame{stroke:#ffe69a!important;stroke-width:3.5!important}
+.rank-s .crest-svg{filter:drop-shadow(0 0 10px #a84bff) drop-shadow(0 0 24px rgba(181,82,255,.8))!important}
+.rank-s .crest-aura{stroke-width:2!important;stroke-dasharray:1 2!important;animation:crestPulse 2.8s ease-in-out infinite}
+.rank-top .crest-svg{filter:drop-shadow(0 0 9px #ffc94a) drop-shadow(0 0 18px #ff9e22) drop-shadow(0 0 28px rgba(255,215,91,.7))!important}
+.rank-top .crest-aura{stroke:#ffe17a!important;stroke-width:2.4!important;stroke-dasharray:7 3!important;animation:crestLightning 1.8s linear infinite}
+.rank-top .crest-detail{stroke:#fff6c9!important;stroke-width:2.6!important}
+@keyframes crestPulse{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes crestLightning{0%,100%{opacity:.45;stroke-dashoffset:0}50%{opacity:1;stroke-dashoffset:18}}
+.rank-card{min-height:100px!important;gap:14px!important;padding:12px!important}
+.rank-card .crest-svg{flex:0 0 76px!important}
