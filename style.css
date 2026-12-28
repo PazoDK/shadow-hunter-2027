@@ -109,3 +109,17 @@ footer input{display:none}
 .bar{background:#101b31;border-color:rgba(99,213,255,.18)}
 .bar i{background:linear-gradient(90deg,#52e5ff,#668bff,#b17cff);box-shadow:0 0 16px rgba(82,218,255,.8)}
 @media(max-width:420px){.hud-readout{font-size:6px}.hud-readout b{font-size:8px}.hud-reticle{width:34px;height:34px}.hud-reticle:before{left:-16px;width:64px;top:16px}.hud-reticle:after{top:-16px;height:64px;left:16px}}
+
+/* Shadow emblem beside project title + holographic typography */
+.titleline{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:92px}
+.titleline h1{flex:1;min-width:0;margin:8px 0;font-size:clamp(18px,4.7vw,27px);line-height:1.16;color:#d9faff;text-shadow:0 0 9px rgba(89,225,255,.55),0 0 22px rgba(137,90,255,.35)}
+.titleline h1 span{display:block;color:#a8eaff;background:linear-gradient(90deg,#d9faff 0%,#6fe8ff 38%,#b28bff 85%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}
+.shadow-emblem{display:block;flex:0 0 auto;width:clamp(64px,19vw,108px);height:92px;object-fit:contain;filter:drop-shadow(0 0 7px rgba(157,65,255,.8)) drop-shadow(0 0 15px rgba(80,205,255,.35));animation:emblemPulse 4s ease-in-out infinite}
+@keyframes emblemPulse{0%,100%{filter:drop-shadow(0 0 6px rgba(157,65,255,.65)) drop-shadow(0 0 12px rgba(80,205,255,.25))}50%{filter:drop-shadow(0 0 11px rgba(185,95,255,.95)) drop-shadow(0 0 20px rgba(80,205,255,.5))}}
+.card h2{color:#bcefff;background:linear-gradient(90deg,#d9fbff 0%,#69e7ff 42%,#c09aff 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 0 14px rgba(96,210,255,.18);letter-spacing:1px}
+.rankrow>div{color:#8cecff;text-shadow:0 0 10px rgba(99,220,255,.35);letter-spacing:1px}
+.rankrow strong{background:linear-gradient(90deg,#d7fbff,#72e8ff,#c39aff);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.stats div{color:#9edff2}
+.stats strong{background:linear-gradient(90deg,#e1faff,#75dfff,#b89aff);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.big{background:linear-gradient(90deg,#9af3ff,#75baff,#c69aff);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+@media(max-width:390px){.titleline{gap:7px}.shadow-emblem{width:68px;height:82px}.titleline h1{font-size:18px}}
