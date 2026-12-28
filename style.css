@@ -461,3 +461,50 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
 .rank-showcase-level b{color:#d8a1ff;font-size:1.3em}
 .rank-showcase-info>small{color:#bda4d7;font-size:10px;letter-spacing:.08em}
 @media(max-width:390px){.rank-showcase{grid-template-columns:90px minmax(0,1fr);gap:8px;padding:16px 9px;min-height:190px}.rank-showcase-crest{min-height:150px;padding-right:6px}.rank-showcase-crest .rank-button{min-height:145px!important}.rank-showcase-crest .rank-crest-art{height:145px!important;width:76px!important}.rank-showcase-info{gap:8px}.rank-showcase-kicker{letter-spacing:.22em}.rank-showcase-name{font-size:16px}.rank-showcase-xp{font-size:16px}.rank-showcase-level{gap:14px;letter-spacing:.1em}}
+
+
+/* v42 — center and slim the rank insignia on mobile and desktop */
+.rank-showcase{
+  grid-template-columns: minmax(78px, 26%) minmax(0,1fr)!important;
+  align-items:center!important;
+}
+.rank-showcase-crest{
+  min-height:0!important;
+  height:100%!important;
+  padding:0 8px 0 0!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+}
+.rank-showcase-crest .rank-button{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  padding:0!important;
+  margin:0 auto!important;
+}
+.rank-showcase-crest .rank-crest-art{
+  display:block!important;
+  width:58px!important;
+  height:142px!important;
+  min-width:0!important;
+  min-height:0!important;
+  flex:0 0 58px!important;
+  aspect-ratio:210 / 512!important;
+  background-size:700% 100%!important;
+  background-position:var(--crest-position,0%) center!important;
+  background-repeat:no-repeat!important;
+  border:0!important;
+  border-radius:0!important;
+  background-color:transparent!important;
+}
+@media(max-width:390px){
+  .rank-showcase{grid-template-columns:76px minmax(0,1fr)!important;gap:8px!important}
+  .rank-showcase-crest{padding-right:5px!important}
+  .rank-showcase-crest .rank-crest-art{
+    width:48px!important;height:118px!important;flex-basis:48px!important;
+  }
+}
