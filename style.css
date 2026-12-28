@@ -378,3 +378,33 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
 .rank-crest-vector .crest-rune{fill:none;stroke:var(--crest);stroke-width:1;opacity:.8}
 .rank-button .rank-crest-vector{width:72px;height:82px;flex-basis:72px}
 .rank-card .rank-crest-vector{width:86px;height:98px;flex-basis:86px}
+
+
+/* v37 — original seven insignia: preserve sprite aspect ratio, never crop or stretch */
+.rank-crest-vector{display:none!important}
+.rank-crest-art{
+ display:block!important;
+ flex:0 0 58px!important;
+ width:58px!important;
+ height:136px!important;
+ min-width:0!important;
+ min-height:0!important;
+ aspect-ratio:210 / 512!important;
+ border-radius:0!important;
+ background-image:url('./assets/crests/rank-sprite.webp')!important;
+ background-repeat:no-repeat!important;
+ background-size:700% 100%!important;
+ background-position:var(--crest-position,0%) center!important;
+ object-fit:contain!important;
+ filter:drop-shadow(0 0 7px color-mix(in srgb,var(--crest) 55%,transparent))!important;
+}
+.rank-button .rank-crest-art{width:50px!important;height:118px!important;flex-basis:50px!important}
+.rank-card .rank-crest-art{width:58px!important;height:136px!important;flex-basis:58px!important}
+.rank-card{min-height:148px!important;align-items:center!important}
+.rank-s .rank-crest-art{filter:drop-shadow(0 0 9px #a84bff) drop-shadow(0 0 18px rgba(181,82,255,.78))!important}
+.rank-top .rank-crest-art{filter:drop-shadow(0 0 9px #ffc94a) drop-shadow(0 0 18px #ff9e22)!important}
+@media(max-width:390px){
+ .rank-button .rank-crest-art{width:46px!important;height:108px!important;flex-basis:46px!important}
+ .rank-card .rank-crest-art{width:52px!important;height:122px!important;flex-basis:52px!important}
+ .rank-card{min-height:134px!important}
+}
