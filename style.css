@@ -817,3 +817,51 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
     aspect-ratio:219.43 / 512!important;
   }
 }
+
+
+/* v48 — crop transparent top/bottom margins in the sprite and center the full crest */
+.rank-showcase-crest{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  padding:0!important;
+  overflow:hidden!important;
+}
+.rank-showcase-crest .rank-button{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  height:100%!important;
+  padding:0!important;
+  margin:0!important;
+  overflow:visible!important;
+  transform:translateX(-6px)!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+.rank-showcase-crest .rank-crest-art{
+  display:block!important;
+  width:clamp(100px,18vw,126px)!important;
+  height:auto!important;
+  aspect-ratio:240 / 283!important;
+  flex:0 0 auto!important;
+  margin:0 auto!important;
+  background-size:700% 181%!important;
+  background-position:var(--crest-position,0%) 50%!important;
+  background-repeat:no-repeat!important;
+  background-color:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  filter:drop-shadow(0 0 7px rgba(255,105,38,.68)) drop-shadow(0 0 14px rgba(174,65,255,.32))!important;
+  mix-blend-mode:normal!important;
+}
+@media(max-width:600px){
+  .rank-showcase-crest .rank-button{transform:translateX(-6px)!important}
+  .rank-showcase-crest .rank-crest-art{
+    width:clamp(100px,18vw,126px)!important;
+    height:auto!important;
+    aspect-ratio:240 / 283!important;
+  }
+}
