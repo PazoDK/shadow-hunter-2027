@@ -1,6 +1,7 @@
 const KEY='shadow-hunter-local-v1';
 const RESET_TAG='shadow-hunter-clean-start-2027-01-04';
-if(localStorage.getItem(RESET_TAG)!=='done'){localStorage.removeItem(KEY);localStorage.setItem(RESET_TAG,'done')}
+const berlinToday=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+if(berlinToday>='2027-01-04'&&localStorage.getItem(RESET_TAG)!=='done'){localStorage.removeItem(KEY);localStorage.setItem(RESET_TAG,'done')}
 const activities=[
 {name:'Krafttraining',attr:'Stärke',xp:20,detail:'Kraft und Muskelaufbau',icon:'🏋️'},
 {name:'Ausdauer',attr:'Ausdauer',xp:20,detail:'Ausdauertraining oder zügiges Gehen',icon:'🏃'},
