@@ -508,3 +508,121 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
     width:48px!important;height:118px!important;flex-basis:48px!important;
   }
 }
+
+
+/* v43 — rebuild hunter status panel to match the supplied wide reference */
+.rank-showcase{
+  box-sizing:border-box!important;
+  width:100%!important;
+  aspect-ratio:2 / 1!important;
+  min-height:0!important;
+  max-height:390px!important;
+  margin:12px 0 4px!important;
+  padding:clamp(12px,2.4vw,24px)!important;
+  display:grid!important;
+  grid-template-columns:40% minmax(0,1fr)!important;
+  gap:clamp(10px,2vw,22px)!important;
+  align-items:center!important;
+  overflow:hidden!important;
+  border:3px solid #a93cff!important;
+  border-radius:0!important;
+  background:
+    radial-gradient(ellipse at 10% 50%,rgba(255,86,26,.17),transparent 36%),
+    radial-gradient(ellipse at 95% 50%,rgba(167,45,255,.2),transparent 42%),
+    linear-gradient(90deg,rgba(8,3,14,.92),rgba(5,3,13,.97) 48%,rgba(8,3,16,.94))!important;
+  box-shadow:0 0 12px #9d37ff,0 0 28px rgba(153,45,255,.4),inset 0 0 28px rgba(132,47,255,.15)!important;
+}
+.rank-showcase:before,.rank-showcase:after{
+  left:10px!important;right:10px!important;height:7px!important;
+  border-top:2px solid #f1b34d!important;
+  border-bottom:1px solid #b34aff!important;
+}
+.rank-showcase:before{top:8px!important}
+.rank-showcase:after{bottom:8px!important}
+.rank-showcase-crest{
+  box-sizing:border-box!important;
+  height:100%!important;min-height:0!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  padding:0 clamp(8px,2vw,20px) 0 0!important;
+  border-right:1px solid rgba(220,146,255,.38)!important;
+}
+.rank-showcase-crest .rank-button{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:100%!important;height:100%!important;min-height:0!important;
+  margin:0!important;padding:0!important;border:0!important;border-radius:0!important;
+  background:transparent!important;box-shadow:none!important;
+}
+.rank-showcase-crest .rank-crest-art{
+  display:block!important;
+  width:clamp(100px,19vw,190px)!important;
+  height:clamp(190px,32vw,290px)!important;
+  min-width:0!important;min-height:0!important;
+  flex:0 0 auto!important;
+  aspect-ratio:210 / 512!important;
+  background-image:url('./assets/crests/rank-sprite.png')!important;
+  background-size:700% 100%!important;
+  background-position:var(--crest-position,0%) center!important;
+  background-repeat:no-repeat!important;
+  border:0!important;border-radius:0!important;background-color:transparent!important;
+  filter:drop-shadow(0 0 8px rgba(255,105,38,.85)) drop-shadow(0 0 20px rgba(174,65,255,.5))!important;
+}
+.rank-showcase-info{
+  min-width:0!important;height:100%!important;
+  display:flex!important;flex-direction:column!important;
+  justify-content:center!important;align-items:stretch!important;
+  gap:clamp(5px,1.1vw,12px)!important;
+  text-align:center!important;
+}
+.rank-showcase-kicker{
+  font-size:clamp(10px,1.8vw,18px)!important;
+  letter-spacing:.28em!important;gap:8px!important;
+}
+.rank-showcase-name{
+  box-sizing:border-box!important;width:100%!important;
+  padding:clamp(5px,1vw,11px) 5px!important;
+  font-size:clamp(15px,3vw,31px)!important;
+  line-height:1.12!important;white-space:nowrap!important;
+  border:2px solid #c34aff!important;
+  box-shadow:0 0 12px rgba(173,62,255,.55),inset 0 0 12px rgba(173,62,255,.16)!important;
+}
+.rank-showcase-info p{
+  font-size:clamp(10px,1.65vw,17px)!important;
+  line-height:1.25!important;
+}
+.rank-showcase-xp{
+  margin-top:0!important;padding:5px 8px!important;
+  font-size:clamp(15px,2.7vw,28px)!important;
+  border:2px solid #a94cff!important;
+}
+.rank-showcase-bar{
+  height:clamp(12px,2vw,20px)!important;
+  padding:2px!important;border-width:2px!important;
+}
+.rank-showcase-level{
+  padding:5px 8px!important;
+  font-size:clamp(12px,2.2vw,23px)!important;
+  gap:clamp(14px,4vw,48px)!important;
+}
+.rank-showcase-info>small{
+  font-size:clamp(9px,1.3vw,13px)!important;
+}
+@media(max-width:520px){
+  .rank-showcase{
+    aspect-ratio:1.82 / 1!important;
+    padding:13px 10px!important;
+    grid-template-columns:38% minmax(0,1fr)!important;
+    gap:8px!important;
+  }
+  .rank-showcase-crest{padding-right:7px!important}
+  .rank-showcase-crest .rank-crest-art{
+    width:clamp(82px,24vw,124px)!important;
+    height:clamp(172px,46vw,230px)!important;
+  }
+  .rank-showcase-info{gap:6px!important}
+  .rank-showcase-kicker{font-size:10px!important;letter-spacing:.18em!important}
+  .rank-showcase-name{font-size:clamp(14px,3.8vw,19px)!important;white-space:normal!important}
+  .rank-showcase-info p{font-size:clamp(9px,2.4vw,12px)!important}
+  .rank-showcase-xp{font-size:clamp(14px,3.8vw,19px)!important}
+  .rank-showcase-level{font-size:clamp(11px,3vw,15px)!important;gap:12px!important;letter-spacing:.08em!important}
+  .rank-showcase-info>small{font-size:9px!important}
+}
