@@ -700,3 +700,35 @@ input.field::placeholder,textarea.field::placeholder{color:#a99bbd!important;-we
  .rank-showcase-info{gap:6px!important}
  .rank-showcase-name{font-size:13px!important}
 }
+
+
+/* v45 — center the crest in its left frame and visually remove sprite backdrop */
+.rank-showcase-crest{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  align-self:stretch!important;
+  min-width:0!important;
+  padding:0!important;
+}
+.rank-showcase-crest .rank-button{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  height:100%!important;
+  min-height:0!important;
+  background:transparent!important;
+}
+.rank-showcase-crest .rank-crest-art{
+  margin:0 auto!important;
+  background-color:transparent!important;
+  mix-blend-mode:screen!important;
+  background-position:var(--crest-position,0%) center!important;
+  background-repeat:no-repeat!important;
+  filter:drop-shadow(0 0 8px rgba(255,105,38,.85)) drop-shadow(0 0 18px rgba(174,65,255,.48))!important;
+}
+@media(max-width:600px){
+  .rank-showcase-crest{justify-content:center!important;padding:0!important}
+  .rank-showcase-crest .rank-crest-art{width:88%!important;height:84%!important}
+}
